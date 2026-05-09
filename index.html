@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Cyber SOC Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🛡️ SECURITY OPERATIONS CENTER</h1>
+    <p>Realtime Cyber Monitoring System - Simulation</p>
+</header>
+
+<!-- DASHBOARD GRID -->
+<div class="grid">
+
+    <div class="card">
+        <h2>🔐 Password Analyzer</h2>
+        <input type="text" id="passwordInput" placeholder="Enter password">
+        <button onclick="analyzePassword()">Analyze</button>
+        <p id="passwordResult"></p>
+    </div>
+
+    <div class="card">
+        <h2>🚨 Threat Detector</h2>
+        <button onclick="scanSystem()">Run Scan</button>
+        <p id="threatResult"></p>
+    </div>
+
+    <div class="card">
+        <h2>📡 Live Network Activity</h2>
+        <div id="logBox"></div>
+    </div>
+
+    <div class="card">
+        <h2>⚠️ System Risk Level</h2>
+        <button onclick="riskCheck()">Check Risk</button>
+        <p id="riskLevel"></p>
+    </div>
+
+</div>
+
+<footer>
+    <p>Cyber SOC Simulator | Developed by Farid</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
